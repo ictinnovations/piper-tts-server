@@ -1,5 +1,7 @@
 # piper-tts-server
 
+**Developed by [ICT Innovations](https://ictinnovations.com/?utm_source=github&utm_medium=referral&utm_campaign=oss&utm_content=piper-tts-server)** · [All our open source projects](https://ictinnovations.com/projects/?utm_source=github&utm_medium=referral&utm_campaign=oss&utm_content=piper-tts-server)
+
 **Paced, streaming [Piper](https://github.com/OHF-Voice/piper1-gpl) TTS for real-time voice pipelines** — Asterisk AudioSocket, RTP, or a browser WebSocket. Optional ElevenLabs cloud voices with automatic local fallback.
 
 [![CI](https://github.com/ictinnovations/piper-tts-server/actions/workflows/ci.yml/badge.svg)](https://github.com/ictinnovations/piper-tts-server/actions)
